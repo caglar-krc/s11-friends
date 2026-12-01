@@ -1,6 +1,8 @@
 import { useForm } from "react-hook-form";
 import { useHistory } from "react-router-dom";
 import axios from "axios";
+import { useContext } from "react";
+import { AuthContext } from "../contexts/AuthContextProvider";
 
 function AddFriend() {
   const {
@@ -9,7 +11,10 @@ function AddFriend() {
     formState: { errors },
   } = useForm({ mode: "onChange" });
 
-  const token = "TODO: token loginden gelecek.";
+
+  const { authUserInfo } = useContext(AuthContext);
+
+  const token = authUserInfo ? authUserInfo.token : "undefined";
 
   const history = useHistory();
   const addFriendSubmit = (data) => {
@@ -24,7 +29,7 @@ function AddFriend() {
       data: JSON.stringify(postData),
     };
     axios(config)
-      .then(function (response) {
+      .then(function () {
         history.push("/friends");
       })
       .catch(function (error) {
