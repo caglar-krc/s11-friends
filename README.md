@@ -1,3 +1,9 @@
+# PROJE HAKKINDA
+
+React kullanarak giriş ve arkadaş listeleme uygulaması geliştirdim. Context API ile kimlik doğrulama durumunu yönettim, localStorage üzerinde kullanıcı oturumunu sakladım ve Private Route kullanarak giriş gerektiren sayfalara erişimi kontrol ettim.
+
+
+
 # Friends
 
 Arkadaşlarınla birlikte bir diziyi birlikte bitirmeye karar verdiniz ve `Friends`'i seçtiniz. Grubun son katılımcılarını netleştirmek için küçük bir uygulama yaptın. Davetsiz misafirleri engellemek için de üye girişi eklemeye karar verdin.
